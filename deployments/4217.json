@@ -1,0 +1,25 @@
+{
+  "chain": "tempo",
+  "chainId": 4217,
+  "contracts": {
+    "ForwardModule": {
+      "address": "0x4955634ffdac4c88bfba71d7093fb1b9259a9647",
+      "blockNumber": 53029433,
+      "commit": "1c8288a",
+      "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+      "timestamp": "2026-12-09T17:01:04.000Z",
+      "txHash": "0x8c9640c67126403fb12520cb5127def898ecac4dfb78a881b4ec7d73158270f9",
+      "version": "1.0.0"
+    },
+    "PaymentRailsFactory": {
+      "address": "0x3db20cb84375eab0067cd90b59b0301276e04b8c",
+      "blockNumber": 53029414,
+      "commit": "1c8288a",
+      "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+      "timestamp": "2026-12-09T17:00:54.000Z",
+      "txHash": "0x27758850dcbfe523aff7cb528d3cacbd1ec692ffe0c413b23efa0a143d33712d",
+      "version": "1.0.0",
+      "constructorArgs": ["0xC1aF21b9f237E3332843F63364A1599Aa722947c"]
+    }
+  }
+}
