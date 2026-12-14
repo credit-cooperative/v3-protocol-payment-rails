@@ -96,7 +96,7 @@
   base = "${BASE_RPC_URL}"
   bsc = "https://bsc-dataseed.binance.org"
   gnosis = "https://rpc.gnosischain.com"
-  optimism = "https://optimism.llamarpc.com"
+  optimism = "${OPTIMISM_RPC_URL}"
   polygon = "https://polygon.llamarpc.com"
   blast = "https://rpc.blast.io"
   linea = "https://rpc.linea.build"
