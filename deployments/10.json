@@ -1,0 +1,65 @@
+{
+  "chain": "optimism",
+  "chainId": 10,
+  "contracts": {
+    "AtumModuleFactory": {
+      "address": "0x33a321ff02578190be33b7c7f0da59d616a1365d",
+      "blockNumber": 160835791,
+      "commit": "42e3d97",
+      "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+      "timestamp": "2026-12-14T17:46:18.679Z",
+      "txHash": "0x3f123ebf27339967429e8376ad0195db3293df17dd87fd80c8dc802e067b325d",
+      "version": "1.0.0",
+      "constructorArgs": [
+        "0xC1aF21b9f237E3332843F63364A1599Aa722947c",
+        "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+      ]
+    },
+    "CCTPBridgeModule": {
+      "address": "0x71122123187ae77d8b6d0dcd7ffdea3ff90adff1",
+      "blockNumber": 160835805,
+      "commit": "42e3d97",
+      "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+      "timestamp": "2026-12-14T17:46:46.308Z",
+      "txHash": "0x0f725732f751503c9aa515c04ab9c3e7371d37d81702fdf582cd0fea3aaf6c1d",
+      "version": "1.0.0",
+      "constructorArgs": [
+        "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
+        "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85"
+      ]
+    },
+    "DexSwapModule": {
+      "address": "0x1086847b9c1c19ceee43885d3b3f9d94ddcd1f6c",
+      "blockNumber": 160835819,
+      "commit": "42e3d97",
+      "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+      "timestamp": "2026-12-14T17:47:11.858Z",
+      "txHash": "0x77a02239eb1b195ca2a6ecdc5428be41073268ea6aef527894ecdc0a80fc51d3",
+      "version": "1.0.0",
+      "constructorArgs": [
+        "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
+        "0x371EAD81c9102C9BF4874A9075FFFf170F2Ee389",
+        "3600"
+      ]
+    },
+    "ForwardModule": {
+      "address": "0x6154d8f3740f595aaad947a7a44881eae5c38992",
+      "blockNumber": 160835751,
+      "commit": "42e3d97",
+      "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+      "timestamp": "2026-12-14T17:45:19.662Z",
+      "txHash": "0x227af19b873278b485208f515f60d96e498ecad8b282b8e04c9eb89392d88f92",
+      "version": "1.0.0"
+    },
+    "PaymentRailsFactory": {
+      "address": "0xb370b80f85cd2a312f6b5f017d8ad5bd827f954c",
+      "blockNumber": 160835775,
+      "commit": "42e3d97",
+      "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+      "timestamp": "2026-12-14T17:45:50.204Z",
+      "txHash": "0x658609bc4cb0fdf5d88fb153d67a02411990214a5df5c783c937e05502e52323",
+      "version": "1.0.0",
+      "constructorArgs": ["0xC1aF21b9f237E3332843F63364A1599Aa722947c"]
+    }
+  }
+}
