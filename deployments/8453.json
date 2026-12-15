@@ -3,16 +3,32 @@
   "chainId": 8453,
   "contracts": {
     "AtumModuleFactory": {
-      "address": "0x8619b1c82e36c9af254e9203361eaaf825d38264",
-      "blockNumber": 53517573,
-      "commit": "7ef5930",
+      "address": "0x06e5e43210e76149996f344edfc09d432fcaebc9",
+      "blockNumber": 70834643,
+      "commit": "7fccb63",
       "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
-      "timestamp": "2026-11-04T20:35:11.330Z",
-      "txHash": "0x0ed30c6d4cb39637525e3fc437161708198562cdc1334d10b889c3363db53774",
+      "timestamp": "2026-12-15T17:55:27.414Z",
+      "txHash": "0x4169dc5aaad689627e169ea876cb2118ace7d4f7643c39338875ed6c3e19956c",
       "version": "1.0.0",
       "constructorArgs": [
         "0xC1aF21b9f237E3332843F63364A1599Aa722947c",
         "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+      ],
+      "history": [
+        {
+          "address": "0x8619b1c82e36c9af254e9203361eaaf825d38264",
+          "blockNumber": 53517573,
+          "commit": "7ef5930",
+          "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+          "timestamp": "2026-11-04T20:35:11.330Z",
+          "txHash": "0x0ed30c6d4cb39637525e3fc437161708198562cdc1334d10b889c3363db53774",
+          "version": "1.0.0",
+          "constructorArgs": [
+            "0xC1aF21b9f237E3332843F63364A1599Aa722947c",
+            "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+          ],
+          "deprecated": "2026-12-15"
+        }
       ]
     },
     "CCTPBridgeModule": {
@@ -42,18 +58,36 @@
       ]
     },
     "CowSwapModuleFactory": {
-      "address": "0x92116b489d7de689971ee5b5836117a59fd9c730",
-      "blockNumber": 53517634,
-      "commit": "7ef5930",
+      "address": "0xdd4389d9fe57d793046dd44c5ca4003aa1b16376",
+      "blockNumber": 70834795,
+      "commit": "7fccb63",
       "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
-      "timestamp": "2026-11-04T20:37:23.146Z",
-      "txHash": "0xb13c563e62741e2bda8d525d0f309faf720daf95362b53415b880571517e705a",
+      "timestamp": "2026-12-15T17:55:52.819Z",
+      "txHash": "0x6e216491e5cfa57495769728a7d9307cb23b72adb8db4b4695c32c17beb679f6",
       "version": "1.0.0",
       "constructorArgs": [
         "0xC1aF21b9f237E3332843F63364A1599Aa722947c",
         "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
         "0xBCF85224fc0756B9Fa45aA7892530B47e10b6433",
         "3600"
+      ],
+      "history": [
+        {
+          "address": "0x92116b489d7de689971ee5b5836117a59fd9c730",
+          "blockNumber": 53517634,
+          "commit": "7ef5930",
+          "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+          "timestamp": "2026-11-04T20:37:23.146Z",
+          "txHash": "0xb13c563e62741e2bda8d525d0f309faf720daf95362b53415b880571517e705a",
+          "version": "1.0.0",
+          "constructorArgs": [
+            "0xC1aF21b9f237E3332843F63364A1599Aa722947c",
+            "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+            "0xBCF85224fc0756B9Fa45aA7892530B47e10b6433",
+            "3600"
+          ],
+          "deprecated": "2026-12-15"
+        }
       ]
     },
     "DexSwapModule": {
@@ -90,14 +124,27 @@
       "constructorArgs": ["0x65655D5d18F41775156CdFb53cC5710E13380070"]
     },
     "PaymentRailsFactory": {
-      "address": "0x19e6e59ecb853760e63190581f24713fad456da9",
-      "blockNumber": 53517539,
-      "commit": "7ef5930",
+      "address": "0xa5c5f0c572c0f843d4234c6316d75fbd5a9c5bf1",
+      "blockNumber": 70834468,
+      "commit": "7fccb63",
       "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
-      "timestamp": "2026-11-04T20:34:27.134Z",
-      "txHash": "0x7486e2167970d05722262b411b26e3b2eb189b0360bda77f7cb639dd78ffea01",
+      "timestamp": "2026-12-15T17:54:56.354Z",
+      "txHash": "0xae300876e684e8975928272efbc9495a6c5103815a1ef43d8181b4c0f6a599cb",
       "version": "1.0.0",
-      "constructorArgs": ["0xC1aF21b9f237E3332843F63364A1599Aa722947c"]
+      "constructorArgs": ["0xC1aF21b9f237E3332843F63364A1599Aa722947c"],
+      "history": [
+        {
+          "address": "0x19e6e59ecb853760e63190581f24713fad456da9",
+          "blockNumber": 53517539,
+          "commit": "7ef5930",
+          "deployer": "0xf44b95991cadd73ed769454a03b3820997f00873",
+          "timestamp": "2026-11-04T20:34:27.134Z",
+          "txHash": "0x7486e2167970d05722262b411b26e3b2eb189b0360bda77f7cb639dd78ffea01",
+          "version": "1.0.0",
+          "constructorArgs": ["0xC1aF21b9f237E3332843F63364A1599Aa722947c"],
+          "deprecated": "2026-12-15"
+        }
+      ]
     }
   }
 }
