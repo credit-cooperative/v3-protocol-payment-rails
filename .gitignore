@@ -29,3 +29,6 @@ yarn.lock
 .solidity-auditor/
 .audit-*/
 *-pashov-ai-audit-report-*.md
+
+# Local scratch files (runbooks, logs, one-off Safe JSONs)
+.tmp/
